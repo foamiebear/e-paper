@@ -3,7 +3,7 @@ export default {
   head: {
     title: 'e-paper',
     htmlAttrs: {
-      lang: 'en',
+      lang: 'zh-CN',
     },
     meta: [
       { charset: 'utf-8' },
@@ -14,8 +14,8 @@ export default {
     link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
   },
 
-  // Global CSS: https://go.nuxtjs.dev/config-css
-  css: [],
+  // Global CSS: https://go.nuxtjs.dev/config-css1
+  css: ['@/assets/css/reset.scss', '@/assets/css/layout.scss'],
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [],
