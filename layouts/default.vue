@@ -8,10 +8,13 @@
             <appSide />
         </aside>
         <main class="g-main">
+        
             <Nuxt />
         </main>
         <!-- 移动端抽屉遮罩 -->
         <div class="g-mask" @click="sideOpen = false"></div>
+        <!-- 全局提示（plugins/toast.js 触发） -->
+        <appToast />
     </div>
 </template>
 <script>
