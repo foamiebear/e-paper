@@ -1,1 +1,17 @@
-// 布局样式
+// 全局基础
+body {
+    background-color: var(--skin-page);
+    // 纸感颗粒
+    background-image: radial-gradient(
+            circle at 50% 50%,
+            rgba(0, 0, 0, 0.02) 1px,
+            transparent 1px
+        ),
+        radial-gradient(circle at 0% 100%, rgba(0, 0, 0, 0.015) 1px, transparent 1px);
+    background-size: 4px 4px, 6px 6px;
+}
+
+// 隐藏滚动条
+::-webkit-scrollbar {
+    display: none;
+}

@@ -15,7 +15,11 @@ export default {
   },
 
   // Global CSS: https://go.nuxtjs.dev/config-css1
-  css: ['@/assets/css/reset.scss', '@/assets/css/layout.scss'],
+  css: [
+    '@/assets/css/reset.scss',
+    '@/assets/css/layout.scss',
+    '@/assets/css/variables.scss',
+  ],
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [],
