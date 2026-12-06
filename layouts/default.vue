@@ -8,7 +8,7 @@
             <appSide />
         </aside>
         <main class="g-main">
-        
+            <AppHeader />
             <Nuxt />
         </main>
         <!-- 移动端抽屉遮罩 -->
